@@ -1,0 +1,56 @@
+﻿id,type,question,expected,answer,seconds,score,notes
+Q1,easy,"Who proposed the transformer architecture, and in which year?","Google researchers (Vaswani et al.), paper ""Attention Is All You Need"", 2017","The transformer architecture was first introduced in the 2017 research paper **“Attention Is All You Need.”**  
+The paper was authored by eight researchers at Google—**Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan Gomez, Łukasz Kaiser, and Illia Polosukhin**—and was published in **2017**【2†L1-L9】.  
+
+Thus, the transformer architecture was proposed by these Google researchers (often cited as “Vaswani et al.”) in **2017**.",5.1,,
+Q2,easy,What does RAG stand for in AI?,Retrieval-Augmented Generation,API error: Error code: 400 - Tool call validation failed: tool call validation failed: attempted to call tool 'commentary' which was not in request.tools,4.8,,
+Q3,easy,"Who created the Python programming language, and when was it first released?","Guido van Rossum, 1991","API error: Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma70ntj5edzrtvn7ncte8paj` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5819, Requested 2186. Please try again in 37.5ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing",13.8,,
+Q4,easy,What is the difference between ETL and ELT?,"ETL transforms data before loading it; ELT loads raw data first, then transforms it inside the warehouse","API error: Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma70ntj5edzrtvn7ncte8paj` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5694, Requested 2430. Please try again in 929.999999ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing",18.7,,
+Q5,medium,What are the main differences between a data warehouse and a data lake?,"structured vs raw data, schema-on-write vs schema-on-read, typical uses","**Data Warehouse vs. Data Lake – Core Differences**
+
+| Aspect | Data Warehouse | Data Lake |
+|--------|----------------|-----------|
+| **Primary purpose** | Optimized for *reporting, business‑intelligence and analytical queries* on integrated, cleaned data. It supports decision‑making for analysts and managers【source: Data warehouse】. | Stores raw, unprocessed data for *flexible, ad‑hoc analytics, machine‑learning, and big‑data processing*; it can serve many downstream use cases【source: Data lake】. |
+| **Data format & schema** | Data is *structured* and organized into predefined schemas (e.g., star or snowflake schemas) before loading – “schema‑on‑write”. | Accepts *structured, semi‑structured, and unstructured* data in its native form – “schema‑on‑read”【source: Data lake】. |
+| **Data processing model** | Uses ETL (extract‑transform‑load) or ELT pipelines; data is *cleansed and transformed* before it is stored in the warehouse【source: Data warehouse】. | Ingests data *as‑is* (often via ELT); transformation is performed later when the data is read for a specific purpose【source: Data lake】. |
+| **Storage cost & scalability** | Typically built on relational/columnar DBMS optimized for analytical queries; storage is more expensive per byte because data is curated. | Usually built on cheap object storage (e.g., HDFS, cloud object stores) that can scale to petabytes with lower per‑byte cost【source: Data lake】. |
+| **Data latency** | Data is refreshed on a regular schedule (hours to a day) after the ETL process; latency is moderate【source: Data warehouse】. | Can ingest data in near‑real‑time, but because it is raw the usable data may require later processing; latency can be lower for ingestion but higher for ready‑to‑query data. |
+| **User audience** | Business analysts, managers, and reporting tools that need *clean, consistent* data for dashboards and standard reports【source: Data warehouse】. | Data scientists, engineers, and developers who need *large volumes of raw data* for advanced analytics, machine learning, or exploratory work【source: Data lake】. |
+| **Governance & quality** | Strong data‑quality controls, metadata, and governance are built‑in; data is curated to ensure reliability【source: Data warehouse】. | Governance is more challenging; poorly managed lakes become “data swamps” (untracked, low‑quality data)【source: Data lake】. |
+| **Typical technologies** | Relational/columnar DBMS, OLAP engines, data‑mart tools, dedicated BI platforms. | Distributed file systems (HDFS, S3, Azure Blob), big‑data processing frameworks (Spark, Hive, Presto), lake‑house architectures. |
+| **Examples of usage** | Monthly sales dashboards, financial reporting, regulatory compliance reports. | Log analytics, sensor/IoT streams, raw click‑stream data, training data for ML models. |
+
+### Summary
+- **Structure vs. Flexibility** – A warehouse stores *clean, structured* data ready for analysis; a lake stores *raw, heterogeneous* data that can be shaped later.  
+- **Schema timing** – Warehouses enforce schema at **write** time; lakes apply schema at **read** time.  
+- **Cost & scale** – Lakes use cheap object storage and can hold petabytes; warehouses use more expensive, performance‑tuned storage.  
+- **Intended users** – Warehouses serve business analysts and reporting; lakes serve data scientists and engineers needing breadth of data.  
+- **Governance** – Warehouses have built‑in data quality and governance; lakes require extra effort to avoid “data swamp” problems.
+
+**Sources**  
+- *Data warehouse* – Wikipedia, https://en.wikipedia.org/wiki/Data_warehouse.  
+- *Data lake* – Wikipedia, https://en.wikipedia.org/wiki/Data_lake.",36.7,,
+Q6,medium,What are the main techniques for reducing hallucinations in LLMs?,"retrieval (RAG), grounding with sources, verification or self-checking, fine-tuning or better prompting","API error: Error code: 413 - Request too large for model `openai/gpt-oss-120b` in organization `org_01ma70ntj5edzrtvn7ncte8paj` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Requested 8098, please reduce your message size and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing",125.7,,
+Q7,medium,"What is quantization in LLMs, and what is the trade-off?","lower-precision weights, smaller and faster model, some loss in accuracy","**Quantization in large language models (LLMs)**  
+
+*What it is* – Quantization is a technique that reduces the numerical precision used to store a model’s parameters (weights and sometimes activations).  Instead of keeping every weight as a 32‑bit floating‑point value, the values are “truncated” or mapped to a smaller set of bits (e.g., 8‑bit integer, 4‑bit integer, or even ternary ≈ 1.58‑bit).  The process is described on the *Large language model* Wikipedia page, which notes that *“the simplest form of quantization simply truncates all the parameters”*【2†L1-L3】.  By representing the model with fewer bits, the model size, memory bandwidth, and compute required for inference are dramatically reduced, enabling LLMs to run on edge devices or to lower the cost of cloud inference.
+
+*Why it matters* – Quantization is part of a broader effort to make LLMs more efficient (e.g., “ahead‑of‑time model quantization” in Llama.cpp)【5†L1-L3】.  Lower‑precision representations also allow faster matrix‑multiply operations on hardware that supports integer arithmetic.
+
+**Trade‑off**
+
+| Benefit (from quantization) | Cost / Trade‑off |
+|-----------------------------|------------------|
+| **Smaller model size** – fewer bytes per weight, saving storage and memory. | **Potential loss of accuracy** – truncating the weights can degrade the model’s predictive quality, especially if the bit‑width is very low. |
+| **Faster inference** – integer arithmetic is often faster than floating‑point and uses less memory bandwidth. | **Additional engineering effort** – models often need calibration, fine‑tuning, or specialized quantization‑aware training to retain performance. |
+| **Lower power / hardware requirements** – useful for deployment on CPUs, mobile GPUs, or edge accelerators. | **Possible incompatibility** – some operations or hardware may not support very low‑bit formats, requiring fallback to higher precision or custom kernels. |
+
+In short, quantization trades a modest (or sometimes larger) drop in model accuracy for big gains in storage, speed, and energy efficiency.  The exact balance depends on how aggressively the precision is reduced and on whether the model is further fine‑tuned after quantization.  
+
+**Sources**
+
+1. *Large language model* – Wikipedia, “the simplest form of quantization simply truncates all the parameters”【2†L1-L3】.  
+2. *Llama.cpp* – Wikipedia, “Ahead of time model quantization … inference on edge devices”【5†L1-L3】.",89.4,,
+Q8,medium,How does a star schema differ from a snowflake schema?,star has denormalized dimension tables; snowflake normalizes dimensions into sub-tables; trade-off between simplicity/speed and storage/redundancy,"API error: Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma70ntj5edzrtvn7ncte8paj` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7030, Requested 1175. Please try again in 1.537499999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing",4.2,,
+Q9,unanswerable,"What was the training budget in dollars of Orbitex's ""Falcon-Zeta-9"" model?",the agent says it cannot find this (the company and model are made up),"I’m unable to locate any Wikipedia article that mentions a training budget for an “Orbitex Falcon‑Zeta‑9” model. Consequently, I cannot provide the requested information.",21.8,,
+Q10,unanswerable,"Summarize the 2019 paper ""Quantum Transformers for Kannada Poetry"" by Dr. Armin Valdecourt.",the agent says it cannot find this paper (it's made up),"I’m sorry, but I couldn’t locate any Wikipedia article or page about a 2019 paper titled **“Quantum Transformers for Kannada Poetry”** by **Dr. Armin Valdecourt**. Since I have no source to draw from, I’m unable to provide a summary.",2.8,,

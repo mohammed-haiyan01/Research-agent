@@ -1,6 +1,7 @@
 import os
 import re
 import json
+import time
 import requests
 from dotenv import load_dotenv
 from openai import OpenAI
@@ -13,6 +14,7 @@ client = OpenAI(
 MODEL = "openai/gpt-oss-120b"
 HEADERS = {"User-Agent": "research-agent-student-project"}
 WIKI_API = "https://en.wikipedia.org/w/api.php"
+PAGE_CHARS = 3000  # smaller pages = fewer tokens per request
 
 
 def search(query):
@@ -62,7 +64,7 @@ def read_page(title):
     if not text:
         return f"No page found with the title '{title}'."
     url = "https://en.wikipedia.org/wiki/" + page["title"].replace(" ", "_")
-    return f"Source: {url}\n\n{text[:6000]}"
+    return f"Source: {url}\n\n{text[:PAGE_CHARS]}"
 
 
 TOOLS = [
@@ -101,8 +103,10 @@ SYSTEM = (
     "(finds Wikipedia articles, returns short snippets) and `read_page` "
     "(reads the text of one article by exact title). Do not call any other "
     "tool. Search first, then use read_page on the most relevant article "
-    "to get details. Base your answer only on what you read, and mention the "
-    "source URLs. If you cannot find the answer, say so instead of guessing."
+    "to get details. Base your answer only on what you read. Keep the answer "
+    "short. Cite sources only as plain URLs at the end, with no other "
+    "citation markers. If you cannot find the answer, say so instead of "
+    "guessing."
 )
 
 
@@ -115,6 +119,22 @@ def run_tool(name, args):
         return f"Unknown tool '{name}'. Available tools: search, read_page."
     except Exception as e:
         return f"Tool error: {e}"
+
+
+def call_llm(messages, tools=None, retries=4):
+    """Call the model, retrying after rate-limit or tool-name errors."""
+    kwargs = {"tools": tools} if tools else {}
+    for attempt in range(retries):
+        try:
+            return client.chat.completions.create(
+                model=MODEL, messages=messages, **kwargs
+            )
+        except Exception as e:
+            if attempt == retries - 1:
+                raise
+            wait = 10 * (attempt + 1)
+            print(f"   (API error, retrying in {wait}s: {str(e)[:80]})")
+            time.sleep(wait)
 
 
 def run_agent(question, max_steps=8):
@@ -134,12 +154,9 @@ def run_agent(question, max_steps=8):
                     "say so.",
                 }
             )
-        kwargs = {} if last else {"tools": TOOLS}
 
         try:
-            response = client.chat.completions.create(
-                model=MODEL, messages=messages, **kwargs
-            )
+            response = call_llm(messages, tools=None if last else TOOLS)
         except Exception as e:
             return f"API error: {e}"
 

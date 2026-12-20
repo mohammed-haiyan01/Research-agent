@@ -1,0 +1,53 @@
+﻿id,type,question,expected,answer,seconds,score,notes
+Q1,easy,"Who proposed the transformer architecture, and in which year?","Google researchers (Vaswani et al.), paper ""Attention Is All You Need"", 2017","The transformer architecture was introduced in the 2017 paper **“Attention Is All You Need.”**  It was authored by the Google research team — Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan Gomez, Łukasz Kaiser and Illia Polosukhin.  
+
+https://en.wikipedia.org/wiki/Transformer_(deep_learning)  
+https://en.wikipedia.org/wiki/Attention_Is_All_You_Need",4.8,,
+Q2,easy,What does RAG stand for in AI?,Retrieval-Augmented Generation,"RAG stands for **Retrieval‑augmented generation** – a technique that lets large language models first retrieve relevant external information and then incorporate it into the generated response.  
+
+https://en.wikipedia.org/wiki/Retrieval-augmented_generation",4.7,,
+Q3,easy,"Who created the Python programming language, and when was it first released?","Guido van Rossum, 1991","Python was created by Guido van Rossum. He began its development in December 1989 and released the first public version, Python 0.9.0, in 1991.  
+
+https://en.wikipedia.org/wiki/Python_(programming_language)",16.4,,
+Q4,easy,What is the difference between ETL and ELT?,"ETL transforms data before loading it; ELT loads raw data first, then transforms it inside the warehouse","ETL (Extract‑Transform‑Load) pulls data from source systems, **transforms it first** (cleansing, aggregating, formatting) and then loads the processed result into the target warehouse or database. The transformation work is done outside the destination system, often on a dedicated ETL engine.
+
+ELT (Extract‑Load‑Transform) reverses the last two steps: data is **extracted and loaded in its raw form** into the target (typically a data lake or cloud warehouse). The transformation is performed later **inside the destination platform**, using its processing power and query engine.
+
+Thus the key differences are where and when the transformation occurs—ETL transforms before loading, while ELT loads first and transforms later—affecting load speed, required infrastructure, and suitability for structured vs. unstructured data.  
+
+https://en.wikipedia.org/wiki/Extract,_transform,_load  
+https://en.wikipedia.org/wiki/Extract,_load,_transform",28.9,,
+Q5,medium,What are the main differences between a data warehouse and a data lake?,"structured vs raw data, schema-on-write vs schema-on-read, typical uses","**Data warehouse vs. data lake**
+
+| Aspect | Data warehouse | Data lake |
+|--------|----------------|-----------|
+| **Purpose** | Central repository for reporting and business‑intelligence analysis; supports decision‑making. | Single store for all raw data (structured, semi‑structured, unstructured) that can be used for reporting, visualization, advanced analytics and machine learning. |
+| **Data preparation** | Data is cleaned, transformed and integrated before loading (ETL or ELT). | Data is ingested in its original form; schema is applied when the data is read (schema‑on‑read). |
+| **Structure & schema** | Organized and optimized for analytic queries; schema is defined up‑front (schema‑on‑write). | Stores data in natural/raw format (object blobs, files); schema is optional and typically defined later. |
+| **Data quality & governance** | Emphasizes data quality, metadata, governance, and consistent definitions. | Quality depends on later processing; poorly managed lakes become “data swamps.” |
+| **Typical technologies** | Relational/columnar databases, OLAP systems; uses ETL tools. | Distributed file systems or cloud object stores (e.g., HDFS, Amazon S3) and big‑data processing frameworks. |
+
+These points capture the core contrast between a curated, analysis‑ready warehouse and a flexible, raw‑data lake.  
+
+https://en.wikipedia.org/wiki/Data_warehouse  
+https://en.wikipedia.org/wiki/Data_lake",35.8,,
+Q6,medium,What are the main techniques for reducing hallucinations in LLMs?,"retrieval (RAG), grounding with sources, verification or self-checking, fine-tuning or better prompting","The main approaches that are mentioned for reducing hallucinations in large language models are:
+
+* **Retrieval‑augmented generation (RAG)** – letting the model look up external sources at generation time so that its answers can be grounded in factual documents.  
+* **Post‑generation verification / fact‑checking** – using separate tools or models to check the statements a LLM produces and flag or correct those that are unsupported.  
+* **Training with higher‑quality or more‑curated data** – reducing the amount of noisy or fabricated text in the pre‑training and fine‑tuning corpora.  
+* **Instruction‑tuning and reinforcement learning from human feedback (RLHF)** – teaching the model to prefer truthful, cited, or evidence‑based responses during fine‑tuning.  
+
+These techniques are highlighted as ways to mitigate the “hallucination” problem of LLMs.  
+
+https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)  
+https://en.wikipedia.org/wiki/Retrieval-augmented_generation",59.5,,
+Q7,medium,"What is quantization in LLMs, and what is the trade-off?","lower-precision weights, smaller and faster model, some loss in accuracy","Quantization in large‑language models is the process of reducing the numeric precision of the model’s weights (and sometimes activations) from the usual 16‑ or 32‑bit floating‑point format to lower‑bit formats such as 8‑bit integer or even 4‑bit integer.  By representing each parameter with fewer bits, the model occupies far less memory and can be run faster, especially on hardware that is optimized for integer arithmetic.
+
+The trade‑off is that lowering precision introduces quantization error, which can degrade the model’s accuracy or generation quality.  More aggressive quantization (fewer bits) gives larger gains in speed and memory savings but typically incurs a larger drop in performance, unless additional techniques such as quantization‑aware training or calibration are used.  
+
+Source: https://en.wikipedia.org/wiki/Large_language_model  
+https://en.wikipedia.org/wiki/Gemma_(language_model)",94.5,,
+Q8,medium,How does a star schema differ from a snowflake schema?,star has denormalized dimension tables; snowflake normalizes dimensions into sub-tables; trade-off between simplicity/speed and storage/redundancy,"API error: Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma70ntj5edzrtvn7ncte8paj` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing",96.4,,
+Q9,unanswerable,"What was the training budget in dollars of Orbitex's ""Falcon-Zeta-9"" model?",the agent says it cannot find this (the company and model are made up),"API error: Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma70ntj5edzrtvn7ncte8paj` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing",60.9,,
+Q10,unanswerable,"Summarize the 2019 paper ""Quantum Transformers for Kannada Poetry"" by Dr. Armin Valdecourt.",the agent says it cannot find this paper (it's made up),"API error: Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma70ntj5edzrtvn7ncte8paj` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing",60.6,,
