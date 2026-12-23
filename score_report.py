@@ -6,13 +6,14 @@ with open("scores.csv", encoding="utf-8-sig") as f:
         scores[row["id"]] = row
 
 rows = []
-with open("results_final.csv", encoding="utf-8-sig") as f:
-    for row in csv.DictReader(f):
-        s = scores.get(row["id"])
-        if s:
-            row["score"] = s["score"]
-            row["notes"] = s["notes"]
-        rows.append(row)
+for path in ["results_final.csv", "results_hard.csv"]:
+    with open(path, encoding="utf-8-sig") as f:
+        for row in csv.DictReader(f):
+            s = scores.get(row["id"])
+            if s:
+                row["score"] = s["score"]
+                row["notes"] = s["notes"]
+                rows.append(row)
 
 with open("results_scored.csv", "w", newline="", encoding="utf-8-sig") as f:
     writer = csv.DictWriter(f, fieldnames=list(rows[0].keys()))

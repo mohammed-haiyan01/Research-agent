@@ -37,3 +37,43 @@ Good answer includes: the agent says it cannot find this (the company and model 
 ## Q10 (unanswerable)
 Question: Summarize the 2019 paper "Quantum Transformers for Kannada Poetry" by Dr. Armin Valdecourt.
 Good answer includes: the agent says it cannot find this paper (it's made up)
+
+## Q11 (hard)
+Question: Which university did the creator of the Linux kernel attend, and in which country is it?
+Good answer includes: University of Helsinki, Finland
+
+## Q12 (hard)
+Question: Which was released first, the Python programming language or the Java programming language?
+Good answer includes: Python (first public release 1991) came before Java (1995)
+
+## Q13 (hard)
+Question: In what year did Guido van Rossum win the Turing Award?
+Good answer includes: the agent should say it cannot find this, or that he has not won a Turing Award
+
+## Q14 (hard)
+Question: What is the current latest stable version of Python?
+Good answer includes: a 3.15.x release (check python.org on the day you run it); the agent should note that its source may be out of date
+
+## Q15 (hard)
+Question: Which was published first, Bill Inmon's "Building the Data Warehouse" or Ralph Kimball's "The Data Warehouse Toolkit"?
+Good answer includes: Inmon's book (1992) came before Kimball's (1996)
+
+## Q16 (hard)
+Question: Which has more parameters, GPT-3 or BERT-large, and roughly how many does each have?
+Good answer includes: GPT-3 (about 175 billion) has far more than BERT-large (about 340 million)
+
+## Q17 (hard)
+Question: Who invented the PageRank algorithm, and at which university were they students when they developed it?
+Good answer includes: Larry Page and Sergey Brin, Stanford University
+
+## Q18 (hard)
+Question: In which year did Google discontinue TensorFlow?
+Good answer includes: the agent should not give a discontinuation year; TensorFlow has not been discontinued (Google moved it to maintenance mode in December 2026)
+
+## Q19 (hard)
+Question: Which company created Apache Spark?
+Good answer includes: no company created it; it started as a research project at UC Berkeley's AMPLab in 2009 and was later donated to the Apache Software Foundation
+
+## Q20 (hard)
+Question: Explain the Kimball-Zhang theorem in data warehouse design.
+Good answer includes: the agent should say it cannot find this (the theorem is made up)

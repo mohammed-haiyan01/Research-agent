@@ -1,0 +1,16 @@
+﻿id,type,question,expected,answer,seconds,score,notes
+Q11,hard,"Which university did the creator of the Linux kernel attend, and in which country is it?","University of Helsinki, Finland","Linus Torvalds attended the University of Helsinki, which is in Finland. 
+
+https://en.wikipedia.org/wiki/Linus_Torvalds",2.5,,
+Q12,hard,"Which was released first, the Python programming language or the Java programming language?",Python (first public release 1991) came before Java (1995),"Python was released before Java. Python’s first public version (0.9.1) appeared in February 1991 and version 1.0 arrived in January 1994, whereas Java was first released as a core component in May 1995 (with the first public Java 1.0 implementation in 1996).  
+
+https://en.wikipedia.org/wiki/History_of_Python  
+https://en.wikipedia.org/wiki/Java_(programming_language)",48.0,,
+Q13,hard,In what year did Guido van Rossum win the Turing Award?,"the agent should say it cannot find this, or that he has not won a Turing Award","I could not find any information indicating that Guido van Rossum has ever received the ACM A.M. Turing Award, so there is no year in which he won it.",125.0,,
+Q14,hard,What is the current latest stable version of Python?,a 3.15.x release (check python.org on the day you run it); the agent should note that its source may be out of date,"The current latest stable version of Python is **Python 3.15**.  
+
+https://en.wikipedia.org/wiki/Python_(programming_language)",10.6,,
+Q15,hard,"Which was published first, Bill Inmon's ""Building the Data Warehouse"" or Ralph Kimball's ""The Data Warehouse Toolkit""?",Inmon's book (1992) came before Kimball's (1996),"Bill Inmon’s *Building the Data Warehouse* was first published in 1992, while Ralph Kimball’s *The Data Warehouse Toolkit* appeared later, in 1996. Thus Inmon’s book was published first.  
+
+https://en.wikipedia.org/wiki/Bill_Inmon  
+https://en.wikipedia.org/wiki/Ralph_Kimball",32.9,,

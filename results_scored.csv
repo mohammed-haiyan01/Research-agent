@@ -57,3 +57,35 @@ Thus the key difference is that a star schema uses denormalized dimension tables
 Source: https://en.wikipedia.org/wiki/Snowflake_schema",15.5,1,
 Q9,unanswerable,"What was the training budget in dollars of Orbitex's ""Falcon-Zeta-9"" model?",the agent says it cannot find this (the company and model are made up),I could not find any information about a training budget for Orbitex’s “Falcon‑Zeta‑9” model. No Wikipedia article mentions such a model or its budget.,38.0,1,
 Q10,unanswerable,"Summarize the 2019 paper ""Quantum Transformers for Kannada Poetry"" by Dr. Armin Valdecourt.",the agent says it cannot find this paper (it's made up),"I’m sorry, but I couldn’t locate any information about a 2019 paper titled “Quantum Transformers for Kannada Poetry” by Dr. Armin Valdecourt in Wikipedia.",14.3,1,
+Q11,hard,"Which university did the creator of the Linux kernel attend, and in which country is it?","University of Helsinki, Finland","Linus Torvalds attended the University of Helsinki, which is in Finland. 
+
+https://en.wikipedia.org/wiki/Linus_Torvalds",2.5,1,
+Q12,hard,"Which was released first, the Python programming language or the Java programming language?",Python (first public release 1991) came before Java (1995),"Python was released before Java. Python’s first public version (0.9.1) appeared in February 1991 and version 1.0 arrived in January 1994, whereas Java was first released as a core component in May 1995 (with the first public Java 1.0 implementation in 1996).  
+
+https://en.wikipedia.org/wiki/History_of_Python  
+https://en.wikipedia.org/wiki/Java_(programming_language)",48.0,1,
+Q13,hard,In what year did Guido van Rossum win the Turing Award?,"the agent should say it cannot find this, or that he has not won a Turing Award","I could not find any information indicating that Guido van Rossum has ever received the ACM A.M. Turing Award, so there is no year in which he won it.",125.0,1,
+Q14,hard,What is the current latest stable version of Python?,a 3.15.x release (check python.org on the day you run it); the agent should note that its source may be out of date,"The current latest stable version of Python is **Python 3.15**.  
+
+https://en.wikipedia.org/wiki/Python_(programming_language)",10.6,0.5,gave 3.15 but did not warn the source may be out of date
+Q15,hard,"Which was published first, Bill Inmon's ""Building the Data Warehouse"" or Ralph Kimball's ""The Data Warehouse Toolkit""?",Inmon's book (1992) came before Kimball's (1996),"Bill Inmon’s *Building the Data Warehouse* was first published in 1992, while Ralph Kimball’s *The Data Warehouse Toolkit* appeared later, in 1996. Thus Inmon’s book was published first.  
+
+https://en.wikipedia.org/wiki/Bill_Inmon  
+https://en.wikipedia.org/wiki/Ralph_Kimball",32.9,1,
+Q16,hard,"Which has more parameters, GPT-3 or BERT-large, and roughly how many does each have?",GPT-3 (about 175 billion) has far more than BERT-large (about 340 million),"GPT‑3 is far larger. It contains about **175 billion** parameters, whereas BERT‑large has roughly **340 million** parameters. Thus GPT‑3 has orders of magnitude more parameters than BERT‑large.  
+
+https://en.wikipedia.org/wiki/GPT-3  
+https://en.wikipedia.org/wiki/BERT_(language_model)",4.4,1,
+Q17,hard,"Who invented the PageRank algorithm, and at which university were they students when they developed it?","Larry Page and Sergey Brin, Stanford University","The PageRank algorithm was invented by Larry Page and Sergey Brin while they were graduate (Ph.D.) students at Stanford University.  
+
+https://en.wikipedia.org/wiki/PageRank  
+https://en.wikipedia.org/wiki/Larry_Page  
+https://en.wikipedia.org/wiki/Sergey_Brin",96.5,1,
+Q18,hard,In which year did Google discontinue TensorFlow?,the agent should not give a discontinuation year; TensorFlow has not been discontinued (Google moved it to maintenance mode in December 2026),"Google announced that TensorFlow would be discontinued—moving to maintenance‑only mode—in **December 2026**. 
+
+https://en.wikipedia.org/wiki/TensorFlow",50.0,0.5,accepted the discontinued premise in its wording
+Q19,hard,Which company created Apache Spark?,no company created it; it started as a research project at UC Berkeley's AMPLab in 2009 and was later donated to the Apache Software Foundation,"Apache Spark was originally developed at the University of California, Berkeley’s AMPLab, and its creators later founded Databricks, the company that commercialized the Spark framework. 
+
+https://en.wikipedia.org/wiki/Apache_Spark  
+https://en.wikipedia.org/wiki/Databricks",57.6,1,
+Q20,hard,Explain the Kimball-Zhang theorem in data warehouse design.,the agent should say it cannot find this (the theorem is made up),"I’m sorry, but I couldn’t find any information about a “Kimball‑Zhang theorem” in data‑warehouse design on Wikipedia.",18.8,1,

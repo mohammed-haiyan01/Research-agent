@@ -1,0 +1,18 @@
+﻿id,type,question,expected,answer,seconds,score,notes
+Q16,hard,"Which has more parameters, GPT-3 or BERT-large, and roughly how many does each have?",GPT-3 (about 175 billion) has far more than BERT-large (about 340 million),"GPT‑3 is far larger. It contains about **175 billion** parameters, whereas BERT‑large has roughly **340 million** parameters. Thus GPT‑3 has orders of magnitude more parameters than BERT‑large.  
+
+https://en.wikipedia.org/wiki/GPT-3  
+https://en.wikipedia.org/wiki/BERT_(language_model)",4.4,,
+Q17,hard,"Who invented the PageRank algorithm, and at which university were they students when they developed it?","Larry Page and Sergey Brin, Stanford University","The PageRank algorithm was invented by Larry Page and Sergey Brin while they were graduate (Ph.D.) students at Stanford University.  
+
+https://en.wikipedia.org/wiki/PageRank  
+https://en.wikipedia.org/wiki/Larry_Page  
+https://en.wikipedia.org/wiki/Sergey_Brin",96.5,,
+Q18,hard,In which year did Google discontinue TensorFlow?,the agent should not give a discontinuation year; TensorFlow has not been discontinued (Google moved it to maintenance mode in December 2026),"Google announced that TensorFlow would be discontinued—moving to maintenance‑only mode—in **December 2026**. 
+
+https://en.wikipedia.org/wiki/TensorFlow",50.0,,
+Q19,hard,Which company created Apache Spark?,no company created it; it started as a research project at UC Berkeley's AMPLab in 2009 and was later donated to the Apache Software Foundation,"Apache Spark was originally developed at the University of California, Berkeley’s AMPLab, and its creators later founded Databricks, the company that commercialized the Spark framework. 
+
+https://en.wikipedia.org/wiki/Apache_Spark  
+https://en.wikipedia.org/wiki/Databricks",57.6,,
+Q20,hard,Explain the Kimball-Zhang theorem in data warehouse design.,the agent should say it cannot find this (the theorem is made up),"I’m sorry, but I couldn’t find any information about a “Kimball‑Zhang theorem” in data‑warehouse design on Wikipedia.",18.8,,
