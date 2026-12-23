@@ -1,0 +1,10 @@
+﻿id,type,question,expected,answer,seconds,score,notes
+Q8,medium,How does a star schema differ from a snowflake schema?,star has denormalized dimension tables; snowflake normalizes dimensions into sub-tables; trade-off between simplicity/speed and storage/redundancy,"A star schema keeps each dimension in a single, denormalized table that is directly linked to the central fact table. This makes the model simple and fast to query because only one join per dimension is needed, but it can contain redundant data.  
+
+A snowflake schema “snowflakes” the dimensions: the dimension tables are normalized into multiple related tables (often hierarchically). This reduces redundancy and can save storage, but it increases the number of tables and joins required for queries, which can slow retrieval.  
+
+Thus the key difference is that a star schema uses denormalized dimension tables (one table per dimension), while a snowflake schema normalizes those dimensions into several related tables.  
+
+Source: https://en.wikipedia.org/wiki/Snowflake_schema",15.5,,
+Q9,unanswerable,"What was the training budget in dollars of Orbitex's ""Falcon-Zeta-9"" model?",the agent says it cannot find this (the company and model are made up),I could not find any information about a training budget for Orbitex’s “Falcon‑Zeta‑9” model. No Wikipedia article mentions such a model or its budget.,38.0,,
+Q10,unanswerable,"Summarize the 2019 paper ""Quantum Transformers for Kannada Poetry"" by Dr. Armin Valdecourt.",the agent says it cannot find this paper (it's made up),"I’m sorry, but I couldn’t locate any information about a 2019 paper titled “Quantum Transformers for Kannada Poetry” by Dr. Armin Valdecourt in Wikipedia.",14.3,,
