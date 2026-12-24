@@ -39,6 +39,17 @@ Raw outputs are in `results_scored.csv`; earlier runs are kept as `results_v1_ba
 
 On unanswerable questions about made-up items, it correctly said it could not find anything.
 
+## After a prompt fix
+
+I added two rules to the system prompt: check a question's premise before answering, and add a "may be out of date" caveat for latest/current-version questions. Re-running the three affected questions (`results_fix1.csv`):
+
+| Question | Before | After |
+|---|---|---|
+| Q14 (latest Python version) | 0.5 | 1 |
+| Q18 (false premise: "discontinued" TensorFlow) | 0.5 | 1 |
+| Q9 (made-up model, regression check) | 1 | 1 |
+
+Overall score on the same 20 questions: 18.5/20 to 19.5/20. Caveat: I wrote the fix after seeing these failures and re-tested on the same questions, so this shows the failures are addressable, not that the agent now handles false premises in general. Fresh questions would be needed to check that.
 ## Limitations
 
 - Searches Wikipedia only.

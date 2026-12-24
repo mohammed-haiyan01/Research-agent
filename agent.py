@@ -106,7 +106,14 @@ SYSTEM = (
     "to get details. Base your answer only on what you read. Keep the answer "
     "short. Cite sources only as plain URLs at the end, with no other "
     "citation markers. If you cannot find the answer, say so instead of "
-    "guessing."
+    "guessing. "
+    "Check the question's premise before answering: if it assumes something "
+    "your sources do not support or contradict (for example an event that "
+    "did not happen), say the premise is wrong instead of answering as if it "
+    "were true. "
+    "For questions about the latest, current or newest version or status of "
+    "something, give what your source says and add that your source may be "
+    "out of date and should be checked on the official website."
 )
 
 
