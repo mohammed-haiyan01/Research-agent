@@ -1,0 +1,14 @@
+﻿id,type,question,expected,answer,seconds,score,notes
+Q21,fresh,In which year was the company founded that created the Java programming language?,"Sun Microsystems, founded in 1982","The company that created Java—Sun Microsystems—was founded in **1982** (February 24, 1982).  
+
+https://en.wikipedia.org/wiki/Sun_Microsystems",3.4,,
+Q22,fresh,In which year was the university founded where Larry Page earned his undergraduate degree?,"University of Michigan, founded in 1817",Larry Page earned his undergraduate degree from the University of Michigan. The University of Michigan was founded in 1817.,64.1,,
+Q23,fresh,"Who wrote the paper that introduced the relational model of data, and which company did he work for at the time?","Edgar F. Codd, IBM","The seminal 1970 paper **“A Relational Model of Data for Large Shared Data Banks”** was written by **Edgar F. Codd**. At the time he authored the paper, Codd was employed by **IBM** (the work originated from an internal IBM research report).  
+
+https://en.wikipedia.org/wiki/A_Relational_Model_of_Data_for_Large_Shared_Data_Banks  
+https://en.wikipedia.org/wiki/Edgar_F._Codd",30.3,,
+Q24,fresh,"Who is the original author of Apache Spark, and what programming language is it mainly written in?",Matei Zaharia; Scala,"The original author of Apache Spark is Matei Zaharia, who created the project while at UC Berkeley’s AMPLab in 2009. The Spark codebase is primarily written in the Scala programming language. 
+
+https://en.wikipedia.org/wiki/Matei_Zaharia  
+https://en.wikipedia.org/wiki/Apache_Spark",82.9,,
+Q25,fresh,"Who created Hadoop, and what is the origin of its name?",Doug Cutting and Mike Cafarella; named after a toy elephant belonging to Cutting's son,"API error: Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01ma70ntj5edzrtvn7ncte8paj` service tier `on_demand` on requests per day (RPD): Limit 100, Used 100, Requested 1. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing",83.1,,

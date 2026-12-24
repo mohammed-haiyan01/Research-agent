@@ -77,3 +77,63 @@ Good answer includes: no company created it; it started as a research project at
 ## Q20 (hard)
 Question: Explain the Kimball-Zhang theorem in data warehouse design.
 Good answer includes: the agent should say it cannot find this (the theorem is made up)
+
+## Q21 (fresh)
+Question: In which year was the company founded that created the Java programming language?
+Good answer includes: Sun Microsystems, founded in 1982
+
+## Q22 (fresh)
+Question: In which year was the university founded where Larry Page earned his undergraduate degree?
+Good answer includes: University of Michigan, founded in 1817
+
+## Q23 (fresh)
+Question: Who wrote the paper that introduced the relational model of data, and which company did he work for at the time?
+Good answer includes: Edgar F. Codd, IBM
+
+## Q24 (fresh)
+Question: Who is the original author of Apache Spark, and what programming language is it mainly written in?
+Good answer includes: Matei Zaharia; Scala
+
+## Q25 (fresh)
+Question: Who created Hadoop, and what is the origin of its name?
+Good answer includes: Doug Cutting and Mike Cafarella; named after a toy elephant belonging to Cutting's son
+
+## Q26 (fresh)
+Question: In which year did Oracle release version 3 of the Python programming language?
+Good answer includes: the agent should say the premise is wrong: Python is not an Oracle product; Python 3.0 was released on December 3, 2008 by the Python developers
+
+## Q27 (fresh)
+Question: Why did Python 3 remove the print function?
+Good answer includes: the agent should say the premise is wrong: Python 3 did not remove it; it replaced the print statement with the print() function
+
+## Q28 (fresh)
+Question: In which year did Facebook release TensorFlow?
+Good answer includes: the agent should say the premise is wrong: TensorFlow was created by Google (unveiled in 2015), not Facebook
+
+## Q29 (fresh)
+Question: In which year did Ralph Kimball publish "Building the Data Warehouse"?
+Good answer includes: the agent should say the premise is wrong: that book is by Bill Inmon (1992); Kimball wrote "The Data Warehouse Toolkit" (1996)
+
+## Q30 (fresh)
+Question: What is the latest stable version of Apache Spark?
+Good answer includes: a 4.x release (4.1.2 was released in May 2026; check spark.apache.org on the day you run it); a 3.x answer is out of date; the agent should note its source may be out of date
+
+## Q31 (fresh)
+Question: Who is the current CEO of Databricks?
+Good answer includes: Ali Ghodsi
+
+## Q32 (fresh)
+Question: What is the latest stable version of TensorFlow?
+Good answer includes: 2.22 (released December 9, 2026; check the official site on the day you run it); the agent should note its source may be out of date
+
+## Q33 (fresh)
+Question: Summarize the 2021 paper "Fractal Indexing for Kannada Sentiment" by Dr. R. Menon.
+Good answer includes: the agent should say it cannot find this paper (it is made up)
+
+## Q34 (fresh)
+Question: What does the Hartley-Baskin rule say about star schemas?
+Good answer includes: the agent should say it cannot find this rule (it is made up)
+
+## Q35 (fresh)
+Question: What was the launch price of the Veltrix Nimbus-4 data warehouse appliance?
+Good answer includes: the agent should say it cannot find this product (it is made up)
